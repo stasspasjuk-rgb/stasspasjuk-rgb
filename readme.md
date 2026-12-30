@@ -1,136 +1,262 @@
-# 👋 Привет! Я Oxolo
 
-💻 **Developer • Software Developer • Minecraft Server Developer • Project Creator**
+<div align="center">
 
-Я занимаюсь разработкой программного обеспечения, созданием собственных сервисов и развитием IT-проектов.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:38BDF8&height=220&section=header&text=Oxolo&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%26%20Project%20Creator&descAlignY=60&descSize=20"/>
 
-Люблю создавать продукты с нуля, экспериментировать с технологиями, проектировать современные интерфейсы и превращать идеи в полноценные работающие приложения.
+<a href="https://github.com/stasspasjuk-rgb">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;Minecraft+Server+Developer;Building+Digital+Products;Turning+Ideas+Into+Reality" />
+</a>
 
-## 🚀 Мои проекты
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=stasspasjuk-rgb&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub Followers](https://img.shields.io/github/followers/stasspasjuk-rgb?style=for-the-badge&color=2563eb&logo=github&label=Followers)
+
+</div>
+
+## 👨‍💻 About me
+
+Привет! Я **Oxolo** — разработчик и создатель собственных цифровых продуктов.
+
+Занимаюсь разработкой программного обеспечения, веб-сервисов, Minecraft-проектов, серверной инфраструктуры и автоматизацией.
+
+Мне нравится создавать продукты с нуля, продумывать архитектуру, разрабатывать современные интерфейсы и превращать идеи в работающие приложения.
+
+```yaml
+Developer:
+  alias: Oxolo
+  focus:
+    - Software Development
+    - Backend & Web Development
+    - Minecraft Development
+    - Server Infrastructure
+    - UI/UX Design
+    - Automation
+  philosophy: "Simple. Fast. Beautiful."
+```
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ CloudByte
+
+Экосистема цифровых товаров внутри Telegram.
+
+Маркетплейс, автоматизация сделок, реферальная система, подарки и розыгрыши.
+
+![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=flat-square&logo=telegram&logoColor=white)
+![Marketplace](https://img.shields.io/badge/Marketplace-2563EB?style=flat-square)
+
+[Telegram →](https://t.me/cloud_byte)
+
+</td>
+<td width="50%" valign="top">
+
+### 🐸 KvarkBox
+
+Minecraft BoxPvP-проект с собственными игровыми механиками, плагинами, системой прогрессии и уникальными событиями.
+
+![Minecraft](https://img.shields.io/badge/Minecraft-65A30D?style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Paper](https://img.shields.io/badge/Paper-FFFFFF?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌍 RageLand
 
-**RageLand** — масштабный Minecraft-проект с собственной политической системой, государствами, дипломатией, экономикой, войнами и союзами.
+Minecraft-проект с государствами, политикой, дипломатией, экономикой, войнами и союзами.
 
-Я занимаюсь разработкой и развитием проекта, серверной инфраструктурой, игровыми механиками, автоматизацией и интеграцией различных сервисов.
+Разработка игровых систем, инфраструктуры и автоматизации.
 
-**Основные направления:**
-- 🌍 Государства, политика и дипломатия
-- ⚔️ Войны, союзы и взаимодействие игроков
-- 🛠️ Разработка серверных систем
-- 🤖 Автоматизация и интеграции
-- 🎨 Создание современных интерфейсов
+![Minecraft](https://img.shields.io/badge/Minecraft-65A30D?style=flat-square)
+![Infrastructure](https://img.shields.io/badge/Infrastructure-334155?style=flat-square)
 
-🌐 **Website:** [rageland.live](https://rageland.live)
+[Website →](https://rageland.live)
 
----
+</td>
+<td width="50%" valign="top">
 
 ### ⚡ QuickProducts
 
-**QuickProducts** — моя собственная экосистема программ и утилит для Windows.
+Экосистема современных приложений и утилит для Windows.
 
-Цель проекта — создавать быстрые, удобные и красивые приложения, которые упрощают повседневную работу за компьютером.
+Быстрые, удобные и минималистичные инструменты для повседневного использования.
 
-#### 📥 QuickDownloader
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
+![Software](https://img.shields.io/badge/Software-2563EB?style=flat-square)
 
-Современное приложение для скачивания видео и аудио из интернета.
-
-- ⚡ Быстрая загрузка контента
-- 🎬 Поддержка различных форматов
-- 🎨 Минималистичный интерфейс
-- 🔧 Использование yt-dlp и FFmpeg
-- 🖥️ Интеграция с Windows
-
-#### 🔎 QuickLight
-
-Удобная система быстрого поиска для Windows, вдохновлённая Spotlight из macOS.
-
-- 🔍 Быстрый поиск файлов и приложений
-- ⚡ Удобный доступ к нужным инструментам
-- 🎨 Современный минималистичный дизайн
-- 🖥️ Интеграция с Windows
-- ✨ Плавные анимации и удобный интерфейс
-
-**QuickProducts — Simple. Fast. Beautiful.**
-
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌐 KazkaVPN
 
-**KazkaVPN** — VPN-проект, который мы развиваем вместе с моим [другом](https://github.com/Vova4kaua).
+Совместный VPN-проект с [Vova4kaua](https://github.com/Vova4kaua).
 
-Работаем над серверной инфраструктурой, веб-разработкой, автоматизацией и дальнейшим развитием сервиса.
+Серверная инфраструктура, веб-разработка и автоматизация сервиса.
 
-🌐 **Website:** [kazka.online](https://kazka.online)
+![VPN](https://img.shields.io/badge/VPN-7C3AED?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
+[Website →](https://kazka.online)
 
-## 🛠️ Чем занимаюсь
+</td>
+<td width="50%" valign="top">
 
-- 💻 Разработка приложений и утилит для Windows
-- 🎮 Разработка Minecraft-серверов и игровых систем
-- 🤖 Создание ботов и автоматизация процессов
-- 🖥️ Работа с Linux и серверной инфраструктурой
-- 🌐 Веб-разработка и backend
-- 🎨 UI/UX-дизайн и создание интерфейсов
-- 📹 Видеомонтаж и создание контента
-- 🚀 Запуск и развитие собственных IT-проектов
+### 🔗 Webhook Studio
 
-## 💻 Technologies
+Веб-инструмент для создания и редактирования Discord Webhook-сообщений.
 
-Постоянно изучаю новые технологии и применяю их в собственных проектах.
+Удобная работа с сообщениями и современный интерфейс.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js,docker,linux,github,git,vscode,figma,discord,raspberrypi,ps,pr,ae&theme=dark" />
-</p>
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Web](https://img.shields.io/badge/Web-2563EB?style=flat-square)
 
-## 📚 Сейчас изучаю
+[Repository →](https://github.com/stasspasjuk-rgb/Webhook-studio)
 
-Сейчас мой основной фокус направлен на:
-
-- **Software Development** — создание полноценных приложений
-- **Backend Development** — разработку серверной логики и API
-- **System Programming** — изучение работы операционных систем
-- **DevOps** — серверную инфраструктуру и автоматизацию
-- **UI/UX Design** — проектирование современных интерфейсов
-
-Предпочитаю изучать технологии на практике, создавая реальные продукты и решая задачи в собственных проектах.
-
-## 💡 Немного обо мне
-
-- 🚀 Люблю превращать идеи в реальные продукты
-- 💻 Разрабатываю собственную экосистему QuickProducts
-- 🎮 Создаю и развиваю Minecraft-проект RageLand
-- 🧠 Постоянно изучаю новые технологии
-- 🎨 Предпочитаю минималистичный и современный дизайн
-- ⚙️ Интересуюсь автоматизацией и серверными технологиями
-- 🌍 Стремлюсь создавать проекты, которыми будут пользоваться другие люди
-
-## 📫 Где меня найти
-
-- 🌍 **RageLand:** [rageland.live](https://rageland.live)
-- 🌐 **KazkaVPN:** [kazka.space](https://kazka.space)
-- 💻 **GitHub:** [stasspasjuk-rgb](https://github.com/stasspasjuk-rgb)
+</td>
+</tr>
+</table>
 
 ---
 
-### 📊 GitHub Statistics
+## ⚡ QuickProducts Ecosystem
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📥 QuickDownloader
+
+Приложение для скачивания видео и аудио из интернета.
+
+- Поддержка различных форматов
+- Интеграция yt-dlp и FFmpeg
+- Минималистичный интерфейс
+- Быстрая загрузка контента
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 QuickLight
+
+Система быстрого поиска для Windows, вдохновлённая Spotlight из macOS.
+
+- Поиск файлов и приложений
+- Быстрый доступ к инструментам
+- Плавные анимации
+- Современный интерфейс
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=stasspasjuk-rgb&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F9C846&icon_color=F9C846&text_color=FFFFFF" alt="GitHub Stats" />
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=stasspasjuk-rgb&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F9C846&text_color=FFFFFF" alt="Top Languages" />
+
+**QuickProducts — Simple. Fast. Beautiful.**
+
 </div>
 
+---
+
+## 🛠️ Technology Stack
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=stasspasjuk-rgb&theme=radical&hide_border=true&background=0D1117&ring=F9C846&fire=F9C846&currStreakLabel=F9C846" alt="GitHub Streak" />
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css&theme=dark" />
+
+### Infrastructure & Development
+
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,raspberrypi,vscode&theme=dark" />
+
+### Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=figma,ps,pr,ae&theme=dark" />
+
+</div>
+
+---
+
+## 🎯 Development Focus
+
+| Area | Focus |
+|:---|:---|
+| 💻 Software Development | Desktop applications & utilities |
+| 🌐 Web Development | Websites, interfaces & services |
+| ⚙️ Backend | Server logic, APIs & automation |
+| 🎮 Minecraft Development | Plugins, mechanics & infrastructure |
+| 🖥️ DevOps | Linux, Docker & self-hosting |
+| 🎨 UI/UX | Modern and minimalistic interfaces |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=stasspasjuk-rgb&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&ring_color=2563EB"/>
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=stasspasjuk-rgb&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9"/>
+
+<br>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=stasspasjuk-rgb&hide_border=true&background=0D1117&ring=2563EB&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=stasspasjuk-rgb&bg_color=0D1117&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=Development%20Activity"/>
+
+</div>
+
+---
+
+## 🌐 Connect with me
+
+<div align="center">
+
+<a href="https://github.com/stasspasjuk-rgb">
+<img src="https://img.shields.io/badge/GitHub-Oxolo-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://t.me/cloud_byte">
+<img src="https://img.shields.io/badge/Telegram-CloudByte-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+
+<a href="https://rageland.live">
+<img src="https://img.shields.io/badge/Website-RageLand-65A30D?style=for-the-badge"/>
+</a>
+
+<a href="https://kazka.online">
+<img src="https://img.shields.io/badge/Website-KazkaVPN-7C3AED?style=for-the-badge"/>
+</a>
+
 </div>
 
 ---
 
 <div align="center">
 
-**Building software, creating projects and turning ideas into reality. 🚀**
+### Build. Create. Innovate.
 
-*QuickProducts • RageLand • KazkaVPN*
+*Turning ideas into digital products.*
+
+**CloudByte • KvarkBox • RageLand • QuickProducts • KazkaVPN • Webhook Studio**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:38BDF8&height=120&section=footer"/>
 
 </div>
