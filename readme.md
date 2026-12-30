@@ -1,7 +1,6 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:38BDF8&height=220&section=header&text=Oxolo&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%26%20Project%20Creator&descAlignY=60&descSize=20"/>
 
 <a href="https://github.com/stasspasjuk-rgb">
 </a>
