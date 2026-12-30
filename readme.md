@@ -4,7 +4,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:38BDF8&height=220&section=header&text=Oxolo&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%26%20Project%20Creator&descAlignY=60&descSize=20"/>
 
 <a href="https://github.com/stasspasjuk-rgb">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;Minecraft+Server+Developer;Building+Digital+Products;Turning+Ideas+Into+Reality" />
 </a>
 
 <br>
